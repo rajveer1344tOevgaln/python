@@ -1,7 +1,9 @@
-# wap to cheak a number entered by user is odd or even.
-
-num = int(input("enter number :"))
-if(num %2 == 0):
-    print("EVEN NUMBER :",num)
+data = list(input("enter value :"))
+print(data)
+copy_1 = data.copy()
+copy_1.reverse()
+print(copy_1)
+if(copy_1 == data):
+    print("palindrome")
 else:
-    print("ODD NUMBER :",num)  
+    print("not palindrome")    

@@ -1,6 +1,8 @@
-# programme to fint length of name input from user
-name = str(input("name : "))
-print("length of name :",len(name))
-# find the repetation of $ in your string
-str = "$hii_$my_$name_$is_$rajveer_patel."
-print("repetation of $ :",(str.count("$")))
+data = []
+mov1 = input("enter movie 1 :")
+data.append(mov1)
+mov2 = input("enter movie 2 :")
+data.append(mov2)
+mov3 = input("enter movie 3 :")
+data.append(mov3)
+print(data)
